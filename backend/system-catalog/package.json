@@ -1,0 +1,10 @@
+{
+  "name": "system-catalog",
+  "version": "1.0.0",
+  "description": "system-catalog service stub",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  }
+}

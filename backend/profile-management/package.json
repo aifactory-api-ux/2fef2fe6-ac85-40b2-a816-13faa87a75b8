@@ -1,0 +1,10 @@
+{
+  "name": "profile-management",
+  "version": "1.0.0",
+  "description": "profile-management service stub",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  }
+}

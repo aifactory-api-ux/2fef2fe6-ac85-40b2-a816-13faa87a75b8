@@ -1,0 +1,10 @@
+{
+  "name": "user-assignment",
+  "version": "1.0.0",
+  "description": "user-assignment service stub",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  }
+}

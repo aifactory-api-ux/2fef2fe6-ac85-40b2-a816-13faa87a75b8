@@ -1,0 +1,10 @@
+{
+  "name": "audit-service",
+  "version": "1.0.0",
+  "description": "audit-service service stub",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
